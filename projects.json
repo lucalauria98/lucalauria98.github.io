@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T13:13:17.719Z",
+  "updated": "2026-12-04T18:38:18.382Z",
   "projects": [
     {
       "name": "Chatautopsie",
@@ -23,7 +23,7 @@
     },
     {
       "name": "Frag den Boss",
-      "description": "Mitarbeiter stellen Fragen wie „Darf ich Kunden duzen?“ – die KI antwortet aus der Wissensbasis des Chefs.",
+      "description": "Mitarbeiter stellen Fragen wie „Darf ich Kunden duzen?“. Die KI antwortet aus der Wissensbasis des Chefs und aus Firmendokumenten (Handbücher, Richtlinien, PDFs), jeweils mit Quellenangabe.",
       "url": "https://github.com/lucalauria98/frag-den-boss",
       "emoji": "📁",
       "type": "Projekt",
