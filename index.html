@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luca Lauria – Lokale KI-Systeme & Automatisierung</title>
+<meta name="description" content="Elektroingenieur, der lokale KI-Systeme baut: RAG, Agenten, Automatisierung – Datenschutz als Architektur.">
+<style>
+  :root{--bg:#0d0f12;--card:#15181d;--line:#262a31;--text:#e8eaed;--muted:#9aa1ab;--accent:#7cc4ff;--ok:#6fd08c}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+  main{max-width:880px;margin:0 auto;padding:64px 24px 96px}
+  h1{font-size:clamp(2rem,5vw,2.8rem);line-height:1.15;letter-spacing:-.02em}
+  h2{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:72px 0 20px}
+  h3{font-size:1.15rem;margin-bottom:6px}
+  p{color:var(--muted)}
+  .lead{font-size:1.15rem;margin:18px 0 28px;max-width:640px}
+  .links a{display:inline-block;margin:0 10px 10px 0;padding:9px 16px;border:1px solid var(--line);border-radius:8px;color:var(--text);text-decoration:none;font-size:.95rem}
+  .links a:hover{border-color:var(--accent)}
+  .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-top:40px}
+  .fact{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px}
+  .fact b{display:block;font-size:1.5rem;color:var(--text)}
+  .fact span{font-size:.9rem;color:var(--muted)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;margin-bottom:16px}
+  .card .row{display:grid;grid-template-columns:110px 1fr;gap:4px 16px;margin-top:14px;font-size:.95rem}
+  .card .row dt{color:var(--muted)}
+  .card .row dd{color:var(--text)}
+  .tags{margin-top:14px}
+  .tag{display:inline-block;font-size:.78rem;padding:3px 9px;border-radius:999px;background:#1d2229;color:var(--muted);margin:0 6px 6px 0}
+  .status{font-size:.8rem;color:var(--ok);float:right}
+  .card a{color:var(--accent);text-decoration:none}
+  .card a:hover{text-decoration:underline}
+  ul.plain{list-style:none}
+  ul.plain li{padding:10px 0;border-bottom:1px solid var(--line);color:var(--muted)}
+  ul.plain li b{color:var(--text)}
+  footer{margin-top:80px;font-size:.85rem;color:var(--muted)}
+  @media(max-width:560px){.card .row{grid-template-columns:1fr}.card .row dt{margin-top:8px}}
+</style>
+</head>
+<body>
+<main>
+
+<header>
+  <h1>Luca Lauria<br>Lokale KI-Systeme, die laufen.</h1>
+  <p class="lead">Elektroingenieur (B.Sc., TH Köln), der Software baut. Ich verbinde Industrie-Erfahrung mit LLMs, RAG und Automatisierung – und halte Daten dort, wo sie hingehören: auf eigener Hardware.</p>
+  <nav class="links">
+    <a href="https://github.com/lucalauria98">GitHub</a>
+    <a href="mailto:l.lauria@icloud.com">E-Mail</a>
+  </nav>
+  <div class="facts">
+    <div class="fact"><b>96 %</b><span>Precision, CNN-Qualitätskontrolle bei 90 Blistern/min (Bayer)</span></div>
+    <div class="fact"><b>8–10 h</b><span>pro Woche eingespart durch KI-Automatisierung (Etteplan, Zahnarztpraxis)</span></div>
+    <div class="fact"><b>50+</b><span>App-Projekte als Tutor beim Bildungsträger Syntax mitentwickelt</span></div>
+  </div>
+</header>
+
+<h2>Projekte</h2>
+
+<article class="card">
+  <span class="status">● läuft</span>
+  <h3>Frag den Boss – lokales RAG für Firmenwissen</h3>
+  <dl class="row">
+    <dt>Problem</dt><dd>Der Chef beantwortet jeden Tag dieselben Fragen seiner Mitarbeiter.</dd>
+    <dt>Lösung</dt><dd>RAG mit Frage-Varianten beim Einlesen, Query-Rewriting bei Unsicherheit, kalibrierten Abstands-Schwellen und Rückfragen („Meinst du …?“). Unbeantwortete Fragen landen anonym beim Chef und wachsen in die Wissensbasis hinein.</dd>
+    <dt>Besonders</dt><dd>Komplett lokal – kein Byte verlässt den Rechner.</dd>
+  </dl>
+  <div class="tags"><span class="tag">Python</span><span class="tag">Ollama</span><span class="tag">ChromaDB</span><span class="tag">RAG</span></div>
+  <p style="margin-top:12px"><a href="https://github.com/lucalauria98/frag-den-boss">Code ansehen →</a></p>
+</article>
+
+<article class="card">
+  <span class="status">● läuft</span>
+  <h3>Chatautopsie – Chatanalyse ohne Cloud</h3>
+  <dl class="row">
+    <dt>Problem</dt><dd>Chat-Analyse-Apps laden private Gespräche auf fremde Server.</dd>
+    <dt>Lösung</dt><dd>Lokale Web-App für WhatsApp, Telegram, Instagram und Signal: Kennzahlen, Scores mit offengelegter Herleitung, regelbasiertes Coaching und optionale KI-Analyse über Ollama – mit automatischer Nachkontrolle der Modellantwort.</dd>
+    <dt>Besonders</dt><dd>Keine Abhängigkeiten, kein Build-Schritt, Server nimmt nur 127.0.0.1 an.</dd>
+  </dl>
+  <div class="tags"><span class="tag">Node.js</span><span class="tag">Ollama</span><span class="tag">Datenschutz</span></div>
+  <p style="margin-top:12px"><a href="https://github.com/lucalauria98/chatautopsie">Code ansehen →</a></p>
+</article>
+
+<article class="card">
+  <span class="status">● Testphase</span>
+  <h3>sport2gether – sich draußen verabreden</h3>
+  <dl class="row">
+    <dt>Problem</dt><dd>Frei zugängliche Sportplätze gibt es viele, Mitspieler findet man schwer.</dd>
+    <dt>Lösung</dt><dd>Fullstack-App mit Karte (~1.100 Sportstätten aus OpenStreetMap), Terminen mit Warteliste, Magic-Link-Anmeldung, Rate-Limits und wöchentlichen Backups mit geprüfter Wiederherstellung.</dd>
+  </dl>
+  <div class="tags"><span class="tag">Next.js</span><span class="tag">TypeScript</span><span class="tag">PostgreSQL</span><span class="tag">OpenStreetMap</span></div>
+  <p style="margin-top:12px"><a href="https://github.com/lucalauria98/sport2gether">Code ansehen →</a></p>
+</article>
+
+<h2>Aus der Praxis</h2>
+<ul class="plain">
+  <li><b>Bayer – CNN-Qualitätskontrolle (Bachelorarbeit).</b> Inline-Erkennung fehlerhafter Blisterverpackungen mit ResNet, an der Linie validiert.</li>
+  <li><b>Etteplan – Elektroplanung Petrochemie.</b> PLT-Stellenlisten mit über 1.000 Stellen, ATEX, EPLAN; KI-Agenten und Makros sparen rund 8 Std. pro Woche.</li>
+  <li><b>Zahnarztpraxis – lokale KI-Workflows.</b> Laut Praxisinhaber rund 2 Std. Ersparnis pro Tag.</li>
+  <li><b>Syntax – Tutor in der Erwachsenenbildung.</b> App-Entwicklung, 35–40 Teilnehmende pro Kurs.</li>
+</ul>
+
+<h2>Weitere Projekte</h2>
+<ul class="plain">
+  <li><b><a style="color:inherit" href="https://github.com/lucalauria98/wortradar">WortRadar</a></b> – vergleicht englische Texte mit deinem Wortschatz.</li>
+  <li><b><a style="color:inherit" href="https://github.com/lucalauria98/FileFinder">FileFinder</a></b> – „Shazam für lokale Dateien“.</li>
+</ul>
+
+<h2>Stack</h2>
+<p>Python · TypeScript · Next.js · Swift/SwiftUI · Ollama · ChromaDB · LangGraph · n8n · Supabase/PostgreSQL · Docker · self-hosted Linux · Claude Code</p>
+
+<footer>© 2026 Luca Lauria · Diese Seite lädt keine externen Schriften, Skripte oder Tracker.</footer>
+</main>
+</body>
+</html>
