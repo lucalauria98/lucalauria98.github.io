@@ -1,13 +1,23 @@
 {
-  "updated": "2026-12-04T12:26:56.818Z",
+  "updated": "2026-12-04T13:13:17.719Z",
   "projects": [
     {
       "name": "Chatautopsie",
-      "description": "Chatverläufe analysieren und daraus lernen, besser zu kommunizieren — vollständig",
+      "description": "Chatverläufe analysieren und daraus lernen, besser zu kommunizieren — auf dem",
       "url": "https://github.com/lucalauria98/chatautopsie",
       "emoji": "🌐",
       "type": "Web-App",
       "status": "ok",
+      "group": "",
+      "updated": "2026-12-04"
+    },
+    {
+      "name": "FileFinder-github",
+      "description": "FileFinder scans your hard drive for video and audio files that contain a specific song — just like Shazam, but for your local files.",
+      "url": "https://github.com/lucalauria98/FileFinder",
+      "emoji": "📁",
+      "type": "Projekt",
+      "status": "",
       "group": "",
       "updated": "2026-12-04"
     },
@@ -22,6 +32,16 @@
       "updated": "2026-12-04"
     },
     {
+      "name": "Timeplus",
+      "description": "",
+      "url": "https://github.com/lucalauria98/Timeplus",
+      "emoji": "📱",
+      "type": "iPhone-App",
+      "status": "",
+      "group": "",
+      "updated": "2026-12-04"
+    },
+    {
       "name": "sport2gether",
       "description": "Finde frei zugängliche Sportplätze in deiner Nähe und verabrede dich dort mit",
       "url": "https://github.com/lucalauria98/sport2gether",
@@ -29,6 +49,16 @@
       "type": "Web-App",
       "status": "",
       "group": "sport2gether",
+      "updated": "2026-12-04"
+    },
+    {
+      "name": "yt-transcriber",
+      "description": "",
+      "url": "https://github.com/lucalauria98/yt-transcriber",
+      "emoji": "🌐",
+      "type": "Web-App",
+      "status": "",
+      "group": "",
       "updated": "2026-12-04"
     },
     {
