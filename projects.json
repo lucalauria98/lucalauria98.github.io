@@ -1,0 +1,45 @@
+{
+  "updated": "2026-12-04T12:26:56.818Z",
+  "projects": [
+    {
+      "name": "Chatautopsie",
+      "description": "Chatverläufe analysieren und daraus lernen, besser zu kommunizieren — vollständig",
+      "url": "https://github.com/lucalauria98/chatautopsie",
+      "emoji": "🌐",
+      "type": "Web-App",
+      "status": "ok",
+      "group": "",
+      "updated": "2026-12-04"
+    },
+    {
+      "name": "Frag den Boss",
+      "description": "Mitarbeiter stellen Fragen wie „Darf ich Kunden duzen?“ – die KI antwortet aus der Wissensbasis des Chefs.",
+      "url": "https://github.com/lucalauria98/frag-den-boss",
+      "emoji": "📁",
+      "type": "Projekt",
+      "status": "ok",
+      "group": "",
+      "updated": "2026-12-04"
+    },
+    {
+      "name": "sport2gether",
+      "description": "Finde frei zugängliche Sportplätze in deiner Nähe und verabrede dich dort mit",
+      "url": "https://github.com/lucalauria98/sport2gether",
+      "emoji": "⚽",
+      "type": "Web-App",
+      "status": "",
+      "group": "sport2gether",
+      "updated": "2026-12-04"
+    },
+    {
+      "name": "wortradar",
+      "description": "Verstehen, bevor du anfängst. WortRadar analysiert englische Songtexte,",
+      "url": "https://github.com/lucalauria98/wortradar",
+      "emoji": "🌐",
+      "type": "Web-App",
+      "status": "",
+      "group": "",
+      "updated": "2026-12-02"
+    }
+  ]
+}

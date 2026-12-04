@@ -100,10 +100,29 @@
 </ul>
 
 <h2>Weitere Projekte</h2>
-<ul class="plain">
+<p id="more-info" style="margin-bottom:12px;font-size:.9rem"></p>
+<ul class="plain" id="more">
   <li><b><a style="color:inherit" href="https://github.com/lucalauria98/wortradar">WortRadar</a></b> – vergleicht englische Texte mit deinem Wortschatz.</li>
   <li><b><a style="color:inherit" href="https://github.com/lucalauria98/FileFinder">FileFinder</a></b> – „Shazam für lokale Dateien“.</li>
 </ul>
+<script>
+// Liste wird automatisch aus projects.json erzeugt (vom App-Dashboard bei jedem Öffentlich-Schalten aktualisiert).
+(function () {
+  var featured = Array.prototype.map.call(document.querySelectorAll('article.card a[href^="https://github.com/"]'), function (a) { return a.href.toLowerCase().replace(/\/$/, ''); });
+  var esc = function (t) { return String(t || '').replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
+  fetch('projects.json', { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+    if (!d || !d.projects) return;
+    var list = d.projects.filter(function (p) { return featured.indexOf(p.url.toLowerCase()) < 0; });
+    if (!list.length) return;
+    document.getElementById('more').innerHTML = list.map(function (p) {
+      return '<li><b><a style="color:inherit" href="' + esc(p.url) + '">' + esc(p.emoji) + ' ' + esc(p.name) + '</a></b>' +
+        (p.description ? ' – ' + esc(p.description) : '') +
+        ' <span class="tag">' + esc(p.type) + '</span>' + (p.updated ? ' <span class="tag">aktualisiert ' + esc(p.updated.split('-').reverse().join('.')) + '</span>' : '') + '</li>';
+    }).join('');
+    document.getElementById('more-info').textContent = (d.projects.length) + ' öffentliche Projekte · automatisch aktualisiert';
+  }).catch(function () {});
+})();
+</script>
 
 <h2>Stack</h2>
 <p>Python · TypeScript · Next.js · Swift/SwiftUI · Ollama · ChromaDB · LangGraph · n8n · Supabase/PostgreSQL · Docker · self-hosted Linux · Claude Code</p>
