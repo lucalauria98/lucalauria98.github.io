@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T04:13:27.895Z",
+  "updated": "2026-12-05T08:25:55.941Z",
   "projects": [
     {
       "name": "Chatautopsie",
@@ -22,22 +22,32 @@
       "updated": "2026-12-05"
     },
     {
-      "name": "Frag den Boss",
-      "description": "Mitarbeiter stellen Fragen wie „Darf ich Kunden duzen?“. Die KI antwortet aus der Wissensbasis des Chefs und aus Firmendokumenten (Handbücher, Richtlinien, PDFs), jeweils mit Quellenangabe.",
-      "url": "https://github.com/lucalauria98/frag-den-boss",
-      "emoji": "📁",
-      "type": "Projekt",
-      "status": "ok",
-      "group": "",
-      "updated": "2026-12-04"
-    },
-    {
       "name": "Timeplus",
       "description": "",
       "url": "https://github.com/lucalauria98/Timeplus",
       "emoji": "📱",
       "type": "iPhone-App",
       "status": "",
+      "group": "",
+      "updated": "2026-12-05"
+    },
+    {
+      "name": "yt-transcriber",
+      "description": "",
+      "url": "https://github.com/lucalauria98/yt-transcriber",
+      "emoji": "🌐",
+      "type": "Web-App",
+      "status": "",
+      "group": "",
+      "updated": "2026-12-05"
+    },
+    {
+      "name": "Frag den Boss",
+      "description": "Mitarbeiter stellen Fragen wie „Darf ich Kunden duzen?“. Die KI antwortet aus der Wissensbasis des Chefs und aus Firmendokumenten (Handbücher, Richtlinien, PDFs), jeweils mit Quellenangabe.",
+      "url": "https://github.com/lucalauria98/frag-den-boss",
+      "emoji": "📁",
+      "type": "Projekt",
+      "status": "ok",
       "group": "",
       "updated": "2026-12-04"
     },
@@ -49,16 +59,6 @@
       "type": "Web-App",
       "status": "",
       "group": "sport2gether",
-      "updated": "2026-12-04"
-    },
-    {
-      "name": "yt-transcriber",
-      "description": "",
-      "url": "https://github.com/lucalauria98/yt-transcriber",
-      "emoji": "🌐",
-      "type": "Web-App",
-      "status": "",
-      "group": "",
       "updated": "2026-12-04"
     },
     {
