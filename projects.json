@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T14:47:53.733Z",
+  "updated": "2026-12-06T15:28:39.419Z",
   "projects": [
     {
       "name": "Chatautopsie",
@@ -22,10 +22,10 @@
       "updated": "2026-12-06"
     },
     {
-      "name": "wortradar",
-      "description": "Verstehen, bevor du anfängst. WortRadar analysiert englische Songtexte,",
+      "name": "WortRadar",
+      "description": "Sprachlern-App: Texte, Songs und eigenes Lexikon – Abdeckung vorhersagen, fehlende Wörter mit FSRS lernen.",
       "url": "https://github.com/lucalauria98/wortradar",
-      "emoji": "🌐",
+      "emoji": "📡",
       "type": "Web-App",
       "status": "ok",
       "group": "Wort",
