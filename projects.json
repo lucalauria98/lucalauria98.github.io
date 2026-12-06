@@ -1,15 +1,25 @@
 {
-  "updated": "2026-12-05T08:25:55.941Z",
+  "updated": "2026-12-06T14:17:53.640Z",
   "projects": [
     {
       "name": "Chatautopsie",
-      "description": "Chatverläufe analysieren und daraus lernen, besser zu kommunizieren .",
+      "description": "Chatverläufe auswerten und daraus lernen, besser zu schreiben. Läuft lokal, ohne Cloud.",
       "url": "https://github.com/lucalauria98/chatautopsie",
       "emoji": "🌐",
       "type": "Web-App",
       "status": "ok",
       "group": "",
-      "updated": "2026-12-05"
+      "updated": "2026-12-06"
+    },
+    {
+      "name": "Frag den Boss",
+      "description": "Mitarbeiter stellen Fragen wie „Darf ich Kunden duzen?“. Die KI antwortet aus der Wissensbasis des Chefs und aus Firmendokumenten (Handbücher, Richtlinien, PDFs), jeweils mit Quellenangabe.",
+      "url": "https://github.com/lucalauria98/frag-den-boss",
+      "emoji": "📁",
+      "type": "Projekt",
+      "status": "ok",
+      "group": "",
+      "updated": "2026-12-06"
     },
     {
       "name": "FileFinder-github",
@@ -42,16 +52,6 @@
       "updated": "2026-12-05"
     },
     {
-      "name": "Frag den Boss",
-      "description": "Mitarbeiter stellen Fragen wie „Darf ich Kunden duzen?“. Die KI antwortet aus der Wissensbasis des Chefs und aus Firmendokumenten (Handbücher, Richtlinien, PDFs), jeweils mit Quellenangabe.",
-      "url": "https://github.com/lucalauria98/frag-den-boss",
-      "emoji": "📁",
-      "type": "Projekt",
-      "status": "ok",
-      "group": "",
-      "updated": "2026-12-04"
-    },
-    {
       "name": "sport2gether",
       "description": "Finde frei zugängliche Sportplätze in deiner Nähe und verabrede dich dort mit",
       "url": "https://github.com/lucalauria98/sport2gether",
@@ -67,8 +67,8 @@
       "url": "https://github.com/lucalauria98/wortradar",
       "emoji": "🌐",
       "type": "Web-App",
-      "status": "",
-      "group": "",
+      "status": "ok",
+      "group": "Wort",
       "updated": "2026-12-02"
     }
   ]
