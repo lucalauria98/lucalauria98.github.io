@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T14:17:53.640Z",
+  "updated": "2026-12-06T14:47:53.733Z",
   "projects": [
     {
       "name": "Chatautopsie",
@@ -19,6 +19,16 @@
       "type": "Projekt",
       "status": "ok",
       "group": "",
+      "updated": "2026-12-06"
+    },
+    {
+      "name": "wortradar",
+      "description": "Verstehen, bevor du anfängst. WortRadar analysiert englische Songtexte,",
+      "url": "https://github.com/lucalauria98/wortradar",
+      "emoji": "🌐",
+      "type": "Web-App",
+      "status": "ok",
+      "group": "Wort",
       "updated": "2026-12-06"
     },
     {
@@ -60,16 +70,6 @@
       "status": "",
       "group": "sport2gether",
       "updated": "2026-12-04"
-    },
-    {
-      "name": "wortradar",
-      "description": "Verstehen, bevor du anfängst. WortRadar analysiert englische Songtexte,",
-      "url": "https://github.com/lucalauria98/wortradar",
-      "emoji": "🌐",
-      "type": "Web-App",
-      "status": "ok",
-      "group": "Wort",
-      "updated": "2026-12-02"
     }
   ]
 }
