@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-06T15:28:39.419Z",
+  "updated": "2026-12-07T07:57:52.550Z",
   "projects": [
+    {
+      "name": "WortRadar",
+      "description": "Sprachlern-App: Texte, Songs und eigenes Lexikon – Abdeckung vorhersagen, fehlende Wörter mit FSRS lernen.",
+      "url": "https://github.com/lucalauria98/wortradar",
+      "emoji": "📡",
+      "type": "Web-App",
+      "status": "ok",
+      "group": "Wort",
+      "updated": "2026-12-07"
+    },
     {
       "name": "Chatautopsie",
       "description": "Chatverläufe auswerten und daraus lernen, besser zu schreiben. Läuft lokal, ohne Cloud.",
@@ -19,16 +29,6 @@
       "type": "Projekt",
       "status": "ok",
       "group": "",
-      "updated": "2026-12-06"
-    },
-    {
-      "name": "WortRadar",
-      "description": "Sprachlern-App: Texte, Songs und eigenes Lexikon – Abdeckung vorhersagen, fehlende Wörter mit FSRS lernen.",
-      "url": "https://github.com/lucalauria98/wortradar",
-      "emoji": "📡",
-      "type": "Web-App",
-      "status": "ok",
-      "group": "Wort",
       "updated": "2026-12-06"
     },
     {
