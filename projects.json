@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-07T13:19:01.611Z",
+  "updated": "2026-12-07T13:49:02.299Z",
   "projects": [
+    {
+      "name": "Frag den Boss",
+      "description": "Mitarbeiter stellen Fragen wie „Darf ich Kunden duzen?“. Die KI antwortet aus der Wissensbasis des Chefs und aus Firmendokumenten (Handbücher, Richtlinien, PDFs), jeweils mit Quellenangabe.",
+      "url": "https://github.com/lucalauria98/frag-den-boss",
+      "emoji": "📁",
+      "type": "Projekt",
+      "status": "ok",
+      "group": "",
+      "updated": "2026-12-07"
+    },
     {
       "name": "WortRadar",
       "description": "Sprachlern-App: Texte, Songs und eigenes Lexikon – Abdeckung vorhersagen, fehlende Wörter mit FSRS lernen.",
@@ -17,16 +27,6 @@
       "url": "https://github.com/lucalauria98/chatautopsie",
       "emoji": "🌐",
       "type": "Web-App",
-      "status": "ok",
-      "group": "",
-      "updated": "2026-12-06"
-    },
-    {
-      "name": "Frag den Boss",
-      "description": "Mitarbeiter stellen Fragen wie „Darf ich Kunden duzen?“. Die KI antwortet aus der Wissensbasis des Chefs und aus Firmendokumenten (Handbücher, Richtlinien, PDFs), jeweils mit Quellenangabe.",
-      "url": "https://github.com/lucalauria98/frag-den-boss",
-      "emoji": "📁",
-      "type": "Projekt",
       "status": "ok",
       "group": "",
       "updated": "2026-12-06"
