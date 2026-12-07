@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-07T17:49:01.428Z",
+  "updated": "2026-12-07T18:19:01.425Z",
   "projects": [
+    {
+      "name": "WhisperVoice",
+      "description": "Native Mac-App, die Sprachnachrichten und YouTube-Videos lokal transkribiert und mit dem Transkript chatten lässt.",
+      "url": "https://github.com/lucalauria98/WhisperVoice",
+      "emoji": "🖥️",
+      "type": "Mac-App",
+      "status": "",
+      "group": "Sprache & Audio",
+      "updated": "2026-12-07"
+    },
     {
       "name": "scanflow",
       "description": "Teilt Scans an PATCH-T-Trennblättern und schickt die Dokumente auf Knopfdruck an Paperless-ngx.",
