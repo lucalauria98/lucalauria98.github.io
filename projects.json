@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T16:49:01.467Z",
+  "updated": "2026-12-07T17:19:01.507Z",
   "projects": [
     {
       "name": "WortRadar",
@@ -20,16 +20,6 @@
       "status": "ok",
       "group": "",
       "updated": "2026-12-06"
-    },
-    {
-      "name": "FileFinder-github",
-      "description": "FileFinder scans your hard drive for video and audio files that contain a specific song — just like Shazam, but for your local files.",
-      "url": "https://github.com/lucalauria98/FileFinder",
-      "emoji": "📁",
-      "type": "Projekt",
-      "status": "",
-      "group": "",
-      "updated": "2026-12-05"
     },
     {
       "name": "Timeplus",
