@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T18:19:01.425Z",
+  "updated": "2026-12-07T19:20:41.504Z",
   "projects": [
     {
       "name": "WhisperVoice",
@@ -13,7 +13,7 @@
     },
     {
       "name": "scanflow",
-      "description": "Teilt Scans an PATCH-T-Trennblättern und schickt die Dokumente auf Knopfdruck an Paperless-ngx.",
+      "description": "Vom Papierstapel zum fertig klassifizierten Dokument, vollautomatisch und komplett lokal.",
       "url": "https://github.com/lucalauria98/scanflow",
       "emoji": "🌐",
       "type": "Web-App",
