@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T11:27:52.274Z",
+  "updated": "2026-12-07T13:19:01.611Z",
   "projects": [
     {
       "name": "WortRadar",
@@ -9,16 +9,6 @@
       "type": "Web-App",
       "status": "ok",
       "group": "Wort",
-      "updated": "2026-12-07"
-    },
-    {
-      "name": "yt-transcriber",
-      "description": "",
-      "url": "https://github.com/lucalauria98/yt-transcriber",
-      "emoji": "🌐",
-      "type": "Web-App",
-      "status": "",
-      "group": "",
       "updated": "2026-12-07"
     },
     {
