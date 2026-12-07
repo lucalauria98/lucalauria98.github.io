@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-07T17:19:01.507Z",
+  "updated": "2026-12-07T17:49:01.428Z",
   "projects": [
+    {
+      "name": "scanflow",
+      "description": "Teilt Scans an PATCH-T-Trennblättern und schickt die Dokumente auf Knopfdruck an Paperless-ngx.",
+      "url": "https://github.com/lucalauria98/scanflow",
+      "emoji": "🌐",
+      "type": "Web-App",
+      "status": "",
+      "group": "",
+      "updated": "2026-12-07"
+    },
     {
       "name": "WortRadar",
       "description": "Sprachlern-App: Texte, Songs und eigenes Lexikon – Abdeckung vorhersagen, fehlende Wörter mit FSRS lernen.",
@@ -30,16 +40,6 @@
       "status": "",
       "group": "",
       "updated": "2026-12-05"
-    },
-    {
-      "name": "sport2gether",
-      "description": "Finde frei zugängliche Sportplätze in deiner Nähe und verabrede dich dort mit",
-      "url": "https://github.com/lucalauria98/sport2gether",
-      "emoji": "⚽",
-      "type": "Web-App",
-      "status": "",
-      "group": "sport2gether",
-      "updated": "2026-12-04"
     }
   ]
 }
