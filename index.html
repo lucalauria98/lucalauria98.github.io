@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Luca Lauria – Lokale KI-Systeme & Automatisierung</title>
-<meta name="description" content="Elektroingenieur, der lokale KI-Systeme baut: RAG, Agenten, Automatisierung – Datenschutz als Architektur.">
+<meta name="description" content="Baut KI-Anwendungen für Alltagsprobleme: RAG, Agenten, Automatisierung – Datenschutz als Architektur.">
 <style>
   :root{--bg:#0d0f12;--card:#15181d;--line:#262a31;--text:#e8eaed;--muted:#9aa1ab;--accent:#7cc4ff;--ok:#6fd08c}
   *{box-sizing:border-box;margin:0;padding:0}
@@ -42,7 +42,7 @@
 
 <header>
   <h1>Luca Lauria<br>Lokale KI-Systeme, die laufen.</h1>
-  <p class="lead">Elektroingenieur (B.Sc., TH Köln), der Software baut. Ich verbinde Industrie-Erfahrung mit LLMs, RAG und Automatisierung – und halte Daten dort, wo sie hingehören: auf eigener Hardware.</p>
+  <p class="lead">Ich baue KI-Anwendungen für Probleme aus meinem Alltag, vom Papierstapel bis zum Firmenwissen. Mit LLMs, RAG und Automatisierung – und mit Daten dort, wo sie hingehören: auf eigener Hardware.</p>
   <nav class="links">
     <a href="https://github.com/lucalauria98">GitHub</a>
     <a href="mailto:l.lauria@icloud.com">E-Mail</a>
@@ -58,14 +58,35 @@
 
 <article class="card">
   <span class="status">● läuft</span>
-  <h3>Frag den Boss – lokales RAG für Firmenwissen</h3>
+  <h3>RAGVOICE – Firmenwissen zum Fragen und Anrufen</h3>
   <dl class="row">
     <dt>Problem</dt><dd>Der Chef beantwortet jeden Tag dieselben Fragen seiner Mitarbeiter.</dd>
-    <dt>Lösung</dt><dd>RAG mit Frage-Varianten beim Einlesen, Query-Rewriting bei Unsicherheit, kalibrierten Abstands-Schwellen und Rückfragen („Meinst du …?“). Unbeantwortete Fragen landen anonym beim Chef und wachsen in die Wissensbasis hinein.</dd>
-    <dt>Besonders</dt><dd>Komplett lokal – kein Byte verlässt den Rechner.</dd>
+    <dt>Lösung</dt><dd>Fragen per Text oder Sprache. Die Antwort kommt nur aus den hinterlegten Quellen und nennt sie. Ohne Treffer erfindet das System nichts, sondern notiert die offene Frage für den Chef, der die Lücke schließt. Suche über Bedeutung und Stichwörter, dazu ein Reranker und ein LangGraph-Ablauf.</dd>
+    <dt>Besonders</dt><dd>Standardmäßig komplett lokal über Ollama. Der Voice Agent nutzt einen EU-Anbieter, Keys bleiben per gitleaks aus dem Git.</dd>
   </dl>
-  <div class="tags"><span class="tag">Python</span><span class="tag">Ollama</span><span class="tag">ChromaDB</span><span class="tag">RAG</span></div>
-  <p style="margin-top:12px"><a href="https://github.com/lucalauria98/frag-den-boss">Code ansehen →</a></p>
+  <div class="tags"><span class="tag">Python</span><span class="tag">LangGraph</span><span class="tag">ChromaDB</span><span class="tag">Ollama</span><span class="tag">Voice Agent</span></div>
+  <p style="margin-top:12px"><a href="https://github.com/lucalauria98/RAG-VOICE">Code ansehen →</a></p>
+</article>
+
+<article class="card">
+  <h3>scanflow – vom Papierstapel zum klassifizierten Dokument</h3>
+  <dl class="row">
+    <dt>Problem</dt><dd>Papierpost digital ablegen, ohne Handarbeit und ohne die Dokumente einem Cloud-Dienst zu geben.</dd>
+    <dt>Lösung</dt><dd>Mac-App, die Scans per eSCL vom Netzwerkscanner holt, Stapel an Trennblättern in Einzeldokumente zerlegt und an Paperless-ngx übergibt. Eine lokale KI (n8n, Ollama, Gemma 3) setzt Titel, Typ, Absender, Tags und Datum.</dd>
+    <dt>Besonders</dt><dd>Durchgehende Pipeline vom Scanner bis ins Archiv. Alle Bibliotheken liegen lokal, es gibt keine CDN-Abhängigkeit.</dd>
+  </dl>
+  <div class="tags"><span class="tag">Electron</span><span class="tag">Paperless-ngx</span><span class="tag">n8n</span><span class="tag">Ollama</span></div>
+  <p style="margin-top:12px"><a href="https://github.com/lucalauria98/scanflow">Code ansehen →</a></p>
+</article>
+
+<article class="card">
+  <h3>WhisperVoice – Transkription auf dem eigenen Mac</h3>
+  <dl class="row">
+    <dt>Lösung</dt><dd>Native Mac-App, die Sprachnachrichten und YouTube-Videos lokal mit Whisper transkribiert. Mit dem Transkript lässt sich chatten, Antworten nennen die Fundstelle mit Zeitstempel.</dd>
+    <dt>Besonders</dt><dd>Reines Swift ohne Paketabhängigkeiten. API-Keys liegen im Schlüsselbund, Unterprozesse starten nur mit Argument-Array. Lokal mit Ollama oder extern wählbar, extern ist gekennzeichnet.</dd>
+  </dl>
+  <div class="tags"><span class="tag">Swift</span><span class="tag">SwiftUI</span><span class="tag">whisper.cpp</span><span class="tag">SQLite</span></div>
+  <p style="margin-top:12px"><a href="https://github.com/lucalauria98/WhisperVoice">Code ansehen →</a></p>
 </article>
 
 <article class="card">
@@ -81,14 +102,14 @@
 </article>
 
 <article class="card">
-  <span class="status">● Testphase</span>
-  <h3>sport2gether – sich draußen verabreden</h3>
+  <span class="status">● läuft</span>
+  <h3>WortRadar – Sprachlernen mit Material, das du liebst</h3>
   <dl class="row">
-    <dt>Problem</dt><dd>Frei zugängliche Sportplätze gibt es viele, Mitspieler findet man schwer.</dd>
-    <dt>Lösung</dt><dd>Fullstack-App mit Karte (~1.100 Sportstätten aus OpenStreetMap), Terminen mit Warteliste, Magic-Link-Anmeldung, Rate-Limits und wöchentlichen Backups mit geprüfter Wiederherstellung.</dd>
+    <dt>Problem</dt><dd>Vor dem Lesen oder Hören weiß man nicht, ob man einen Song oder Text versteht.</dd>
+    <dt>Lösung</dt><dd>Analysiert englische Songtexte, Blogposts, Untertitel und Bücher, vergleicht sie mit deinem Wortschatz und sagt voraus, was du verstehst. Pro Dokument entsteht ein Vokabel-Deck, geübt wird mit Spaced Repetition (FSRS).</dd>
   </dl>
-  <div class="tags"><span class="tag">Next.js</span><span class="tag">TypeScript</span><span class="tag">PostgreSQL</span><span class="tag">OpenStreetMap</span></div>
-  <p style="margin-top:12px"><a href="https://github.com/lucalauria98/sport2gether">Code ansehen →</a></p>
+  <div class="tags"><span class="tag">Python</span><span class="tag">FSRS</span><span class="tag">Spaced Repetition</span></div>
+  <p style="margin-top:12px"><a href="https://github.com/lucalauria98/wortradar">Code ansehen →</a></p>
 </article>
 
 <h2>Aus der Praxis</h2>
@@ -102,8 +123,7 @@
 <h2>Weitere Projekte</h2>
 <p id="more-info" style="margin-bottom:12px;font-size:.9rem"></p>
 <ul class="plain" id="more">
-  <li><b><a style="color:inherit" href="https://github.com/lucalauria98/wortradar">WortRadar</a></b> – vergleicht englische Texte mit deinem Wortschatz.</li>
-  <li><b><a style="color:inherit" href="https://github.com/lucalauria98/FileFinder">FileFinder</a></b> – „Shazam für lokale Dateien“.</li>
+  <li><b><a style="color:inherit" href="https://github.com/lucalauria98/FileFinder">FileFinder</a></b> – findet Songs in lokalen Video- und Audiodateien („Shazam für lokale Dateien“).</li>
 </ul>
 <script>
 // Liste wird automatisch aus projects.json erzeugt (vom App-Dashboard bei jedem Öffentlich-Schalten aktualisiert).
@@ -112,14 +132,15 @@
   var esc = function (t) { return String(t || '').replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
   fetch('projects.json', { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
     if (!d || !d.projects) return;
-    var list = d.projects.filter(function (p) { return featured.indexOf(p.url.toLowerCase()) < 0; });
-    if (!list.length) return;
-    document.getElementById('more').innerHTML = list.map(function (p) {
+    var more = document.getElementById('more');
+    var have = Array.prototype.map.call(more.querySelectorAll('a'), function (a) { return a.href.toLowerCase().replace(/\/$/, ''); });
+    var list = d.projects.filter(function (p) { var u = p.url.toLowerCase(); return featured.indexOf(u) < 0 && have.indexOf(u) < 0; });
+    more.insertAdjacentHTML('beforeend', list.map(function (p) {
       return '<li><b><a style="color:inherit" href="' + esc(p.url) + '">' + esc(p.emoji) + ' ' + esc(p.name) + '</a></b>' +
         (p.description ? ' – ' + esc(p.description) : '') +
         ' <span class="tag">' + esc(p.type) + '</span>' + (p.updated ? ' <span class="tag">aktualisiert ' + esc(p.updated.split('-').reverse().join('.')) + '</span>' : '') + '</li>';
-    }).join('');
-    document.getElementById('more-info').textContent = (d.projects.length) + ' öffentliche Projekte · automatisch aktualisiert';
+    }).join(''));
+    document.getElementById('more-info').textContent = 'Weitere öffentliche Projekte · automatisch aus dem App-Dashboard aktualisiert';
   }).catch(function () {});
 })();
 </script>
