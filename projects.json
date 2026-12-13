@@ -1,16 +1,6 @@
 {
-  "updated": "2026-12-07T19:20:41.504Z",
+  "updated": "2026-12-13T21:22:30.225Z",
   "projects": [
-    {
-      "name": "WhisperVoice",
-      "description": "Native Mac-App, die Sprachnachrichten und YouTube-Videos lokal transkribiert und mit dem Transkript chatten lässt.",
-      "url": "https://github.com/lucalauria98/WhisperVoice",
-      "emoji": "🖥️",
-      "type": "Mac-App",
-      "status": "",
-      "group": "Sprache & Audio",
-      "updated": "2026-12-07"
-    },
     {
       "name": "scanflow",
       "description": "Vom Papierstapel zum fertig klassifizierten Dokument, vollautomatisch und komplett lokal.",
@@ -19,6 +9,16 @@
       "type": "Web-App",
       "status": "",
       "group": "",
+      "updated": "2026-12-13"
+    },
+    {
+      "name": "WhisperVoice",
+      "description": "Native Mac-App, die Sprachnachrichten und YouTube-Videos lokal transkribiert und mit dem Transkript chatten lässt.",
+      "url": "https://github.com/lucalauria98/WhisperVoice",
+      "emoji": "🖥️",
+      "type": "Mac-App",
+      "status": "",
+      "group": "Sprache & Audio",
       "updated": "2026-12-07"
     },
     {
