@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-13T21:22:30.225Z",
+  "updated": "2026-12-17T16:30:08.628Z",
   "projects": [
+    {
+      "name": "WortRadar",
+      "description": "Sprachlern-App: Texte, Songs und eigenes Lexikon – Abdeckung vorhersagen, fehlende Wörter mit FSRS lernen.",
+      "url": "https://github.com/lucalauria98/wortradar",
+      "emoji": "📡",
+      "type": "Web-App",
+      "status": "ok",
+      "group": "Wort",
+      "updated": "2026-12-17"
+    },
     {
       "name": "scanflow",
       "description": "Vom Papierstapel zum fertig klassifizierten Dokument, vollautomatisch und komplett lokal.",
@@ -19,16 +29,6 @@
       "type": "Mac-App",
       "status": "",
       "group": "Sprache & Audio",
-      "updated": "2026-12-07"
-    },
-    {
-      "name": "WortRadar",
-      "description": "Sprachlern-App: Texte, Songs und eigenes Lexikon – Abdeckung vorhersagen, fehlende Wörter mit FSRS lernen.",
-      "url": "https://github.com/lucalauria98/wortradar",
-      "emoji": "📡",
-      "type": "Web-App",
-      "status": "ok",
-      "group": "Wort",
       "updated": "2026-12-07"
     },
     {
